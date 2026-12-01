@@ -72,6 +72,9 @@ A Bebida é reescrita por `formatBebidaForCopy(val)` conforme a cor:
 | Verde    | `Duro`       | `R MOLE`         | `Duro Mole`             |
 | Amarelo  | `Duro Riado` | `R1L FERMENTADO` | `Duro Riado Fermentado` |
 | Vermelho | `Rio`        | `RL1B`           | `Rio`                   |
+| Vermelho com `BZ` | `Rio Zona` | `RLBZ`     | `Rio Zona`              |
+
+`Rio Zona` só vale quando o código (primeira palavra) tem `BZ` **junto**: `BZ`, `RLBZ` → `Rio Zona`; `B1Z`, `ZB` → `Rio` (e `B Z` → `Rio Z`, porque o `Z` vira palavra extra).
 
 As palavras depois da primeira são capitalizadas e concatenadas ao prefixo. Sem cor reconhecida, o valor é copiado como está.
 

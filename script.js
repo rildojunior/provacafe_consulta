@@ -448,8 +448,11 @@ function formatBebidaForCopy(val) {
     'bebida-yellow': 'Duro Riado',
     'bebida-red': 'Rio'
   }
-  const prefix = prefixMap[colorClass]
+  let prefix = prefixMap[colorClass]
   if (!prefix) return val
+  // "BZ" junto no código (ex.: BZ, RLBZ) → "Rio Zona"; B e Z separados não contam
+  const code = (val || '').split(' ')[0].toUpperCase()
+  if (code.includes('BZ')) prefix = 'Rio Zona'
   const parts = (val || '').split(' ')
   const suffix =
     parts.length > 1

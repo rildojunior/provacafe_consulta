@@ -4,6 +4,12 @@ Entradas mais recentes no topo. Cada uma diz **o que** foi decidido e **por quê
 
 ---
 
+## 2026-12-01 — Cópia: "BZ" vira "Rio Zona"
+
+- Na cópia do card, Bebida cujo código tem `BZ` junto (ex.: `BZ`, `RLBZ`) sai como `Rio Zona` em vez de `Rio`.
+- **Por quê:** pedido do usuário para diferenciar lotes "zona" no texto colado.
+- B e Z separados (`B1Z`) ou invertidos (`ZB`) continuam `Rio`; com espaço (`B Z`) sai `Rio Z`. A cor do chip não muda (segue vermelho).
+
 ## 2026-11-06 — Repositório público (necessário para o GitHub Pages)
 
 - O site saiu do ar (404) e parou de receber builds depois que o repositório ficou privado: no plano gratuito, o Pages só funciona com repositório público.

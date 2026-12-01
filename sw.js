@@ -3,7 +3,7 @@
    Cache dos arquivos estáticos + dados offline
    ============================================= */
 
-const CACHE_NAME = 'consulta-lotes-v20'
+const CACHE_NAME = 'consulta-lotes-v21'
 
 const STATIC_FILES = [
   './',
